@@ -58,6 +58,10 @@ h1 {
   display: none;
 }
 
+.only-desktop {
+  display: none;
+}
+
 @media (width >= 80em) {
   .container {
     max-width: 39.1875rem;
