@@ -1,0 +1,35 @@
+header {
+
+  .turn-back {
+    margin-bottom: 1rem;
+  }
+
+  a {
+    text-decoration: none;
+    color: var(--color-brand);
+
+    & img {
+      padding-right: 3px;
+    }
+  }
+
+  & h1 {
+    margin-bottom: 2.6875rem;
+  }
+
+}
+
+@media (width >= 80em) {
+  .turn-back {
+    & h1 {
+      margin-bottom: 2.75rem;
+    }
+  }
+
+  .log {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 1.5625rem;
+  }
+}

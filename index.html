@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de compras - quicklist</title>
+  <link rel="stylesheet" href="styles/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="logo display-none">
+    <img src="/icons/logo.svg" alt="Logo">
+  </div>
+
+  <div id="mobile" class="container">
+    <header>
+      <div class="turn-back">
+        <a href="#"><img src="/icons/arrow.svg" alt="">Voltar</a>
+      </div>
+      <div>
+        <h1>Compras da semana</h1>
+      </div>
+    </header>
+
+    <form id="form-item">
+      <div class="add-item">
+        <input type="text" name="has-added" id="has-added" placeholder="Adicione um novo item" class="input-item">
+        <button type="submit">Adicionar item</button>
+      </div>
+
+      <div class="list">
+        <div class="item">
+          <div class="choose">
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="loaf-bread" id="loaf-bread">
+          </div>
+          <span>Pão de forma</span>
+          <img src="icons/trash.svg" class="remove" alt="Ícone de lixo">
+        </div>
+        <div class="item">
+          <div class="choose">
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="black-coffe" id="black-coffe">
+          </div>
+          <span>Café preto</span>
+          <img src="icons/trash.svg" class="remove" alt="Ícone de lixo">
+        </div>
+        <div class="item">
+          <div class="choose">
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="orange-juice" id="orange-juice">
+          </div>
+          <span>Suco de laranja</span>
+          <img src="icons/trash.svg" class="remove" alt="Ícone de lixo">
+        </div>
+        <div class="item">
+          <div class="choose">
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="cookie" id="cookie">
+          </div>
+          <span>Bolacha</span>
+          <img src="icons/trash.svg" class="remove" alt="Ícone de lixo">
+        </div>
+      </div>
+      <div class="display-none">
+        <div class="message-alert">
+          <img src="/icons/alert.svg" alt="Ícone de alerta">
+          <span>O item foi removido da lista</span>
+          <img src="/icons/close.svg" class="close" alt="Ícone de fechar">
+        </div>
+      </div>
+    </div>
+  </form>
+  <script src="./js/index.js"></script>
+</body>
+</html>
